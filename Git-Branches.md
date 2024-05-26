@@ -20,7 +20,7 @@ Run `git checkout <branch-name>`
 
 ## Merging commits to Main
 
-Push the commits on your branch to github using `git push`
+Push the commits on your branch to GitHub using `git push`. If the branch does not already exist in the remote (GitHub) repository, it may ask you about creating the branch there - so confirm that you wish to.
 
 Open the [github project](https://github.com/Clayton-TV/claytontv) and create a pull request from your branch.
 
