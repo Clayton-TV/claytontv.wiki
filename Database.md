@@ -28,13 +28,14 @@ Italic entries are optional inputs.
 * Labels : **Labels**[1]
 * Ministry : **Ministry**[0..*]
 * _Series_ : **Series**[0,1]
+* NumbInSeries : int 
 * Name : str
 * _Description_ : str
 * _Speaker/Artist_ : **Speaker/Artist**[0***]
 * _Bible Book_ : **Bible Books**[0..*]
-* _Date Recorded_ : Date
-* _Date Created_ : Date
-* _Date Modified_ : Date
+* _DateRecorded_ : Date
+* _DateCreated_ : Date
+* _DateModified_ : Date
 * IsLivestream: Bool
 * Channel : **Channel**[1]
 * Topic : _**Topic**_[0..*]
