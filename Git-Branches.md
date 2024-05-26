@@ -1,7 +1,5 @@
 # Git Branches
 
-# WIP: these instructions need checking to make sure they are correct!
-
 ## Introduction
 
 To separate out the development work from the current main branch, development is undertaken in separate branches.
