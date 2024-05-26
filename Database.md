@@ -8,7 +8,7 @@ This wiki is based on
 
 ## References
 
-1. [UML_claytonDB(https://docs.google.com/presentation/d/1rchfotEtxwrNWhZ361O7VdPJLFt2AgHBkKpz9gZ8QPs/edit#slide=id.g2c6acac7f67_7_1)
+1. [UML_claytonDB](https://docs.google.com/presentation/d/1rchfotEtxwrNWhZ361O7VdPJLFt2AgHBkKpz9gZ8QPs/edit#slide=id.g2c6acac7f67_7_1)
 
 ## Data Tables
 
