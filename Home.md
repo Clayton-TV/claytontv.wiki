@@ -18,4 +18,4 @@ Clayton TV has an extensive range of teaching and preaching organised by both se
 
 ### Development
 
-* Submitting changes via [git branches](https://github.com/Clayton-TV/claytontv/wiki/GitBranches) and [pull requests](https://github.com/Clayton-TV/claytontv/wiki/PullRequests)
+* Submitting changes via [git branches](https://github.com/Clayton-TV/claytontv/wiki/Git-Branches) and [pull requests](https://github.com/Clayton-TV/claytontv/wiki/Pull-Requests)
