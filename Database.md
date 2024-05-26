@@ -12,10 +12,12 @@ This wiki is based on the original discussion captured in reference 1.
 
 ## Data Tables
 
-Currently the following data tables are planned.
+Currently the following high level data tables are planned.
 
 Bold entries are links to other tables.
 Italic entries are optional inputs. 
+
+
 
 
 ### Videos
@@ -23,9 +25,7 @@ Italic entries are optional inputs.
 * _Demographic_ : **Demographic**[0..*]
 * URL : str
 * ID Number : str
-* Label Series: str (Primarily for admin portal)
-* Label Subseries : str (Primarily for admin portal)
-* Label Episode : str (Primarily for admin portal)
+* Labels : **Labels**[1]
 * Ministry : **Ministry**[0..*]
 * _Series_ : **Series**[0,1]
 * Name : str
@@ -39,6 +39,11 @@ Italic entries are optional inputs.
 * Channel : **Channel**[1]
 * Topic : _**Topic**_[0..*]
 
+### Labels
+
+* Series : str 
+* Subseries : str
+* Episodes : str
 
 ### Topic
 
@@ -72,7 +77,7 @@ Italic entries are optional inputs.
 
 ### Series
 
-Title : str
+* Title : str
 * _Summary_ : str
 * _Topic_ : Topic[0..*]
 * _Speaker_ : Speaker[0..*]
@@ -101,6 +106,7 @@ Title : str
 * _Channel_ : Channel[0..*]
 *_ Weblink_: URL
 * Thumbnail : str (file location or url)
+
 
 ### Demographic 
 (e.g. kids, youth, international, seekers)
