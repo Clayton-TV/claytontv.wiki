@@ -1,1 +1,10 @@
-Welcome to the claytontv wiki!
+### Welcome to the Clayton-TV wiki!
+
+## About Clayton-TV
+
+Clayton TV - broadcasting excellent, free, Bible teaching, music and courses for Christians around the world. New programmes and live content weekly.
+
+At Clayton TV watch up-to-date weekly sermons from several evangelical churches around the world and check out our live-streamed church services every Sunday.
+
+Clayton TV has an extensive range of teaching and preaching organised by both series and Bible book from well-known Christian speakers including Don Carson, Alistair Begg, Vaughan Roberts, Rico Tice, John Lennox and John Wyatt.
+
