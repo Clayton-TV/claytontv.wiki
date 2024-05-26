@@ -20,7 +20,7 @@ Italic entries are optional inputs.
 
 ### Videos
 
-* _Demographic_ : str
+* _Demographic_ : **Demographic**[0..*]
 * URL : str
 * ID Number : str
 * Label Series: str (Primarily for admin portal)
@@ -30,7 +30,7 @@ Italic entries are optional inputs.
 * _Series_ : **Series**[0,1]
 * Name : str
 * _Description_ : str
-* _Speaker/Artist_ : **Speaker/Artist**[0…*]
+* _Speaker/Artist_ : **Speaker/Artist**[0***]
 * _Bible Book_ : **Bible Books**[0..*]
 * _Date Recorded_ : Date
 * _Date Created_ : Date
@@ -103,3 +103,10 @@ Title : str
 * Thumbnail : str (file location or url)
 
 ### Demographic 
+(e.g. kids, youth, international, seekers)
+* Name : str
+* _Summary_ : str
+* Series : Series[0..*]
+* Topics : Topic[0..*]
+* Videos : Videos[0..*]
+* Thumbnail : str (file location or url)
