@@ -21,23 +21,24 @@ Italic entries are optional inputs.
 ### Videos
 
 * _Demographic_ : str
-* **URL** : str
-* **ID Number** : str
+* URL : str
+* ID Number : str
 * Label Series: str (Primarily for admin portal)
 * Label Subseries : str (Primarily for admin portal)
 * Label Episode : str (Primarily for admin portal)
-* **Ministry**[0..*]
-* _**Series**_[0,1]
+* Ministry : **Ministry**[0..*]
+* _Series_ : **Series**[0,1]
 * Name : str
 * _Description_ : str
-* _**Speaker**_ : str [0…*]
-* _**Bible Books**_[0..*]
+* _Speaker/Artist_ : **Speaker/Artist**[0…*]
+* _Bible Book_ : **Bible Books**[0..*]
 * _Date Recorded_ : Date
-* _Date AddedtoDB_ : Date
-* IsLivestream: Boul
-* Livestream Date: Date
-* **Channel**[1]
-* **Topic**[0..*]
+* _Date Created_ : Date
+* _Date Modified_ : Date
+* IsLivestream: Bool
+* Channel : **Channel**[1]
+* Topic : _**Topic**_[0..*]
+
 
 ### Topic
 
@@ -48,14 +49,57 @@ Italic entries are optional inputs.
 * _Series_ : Series[0..*]
 
 
-### Speaker
+### Speaker/Artist
+
+* Name : str
+* _Bio_ : str
+* _Videos_ : **Video[0,1]**
+* _Series_ : **Series[0,1]**
+* Thumbnail : str (file location or url)
+ 
 
 ### Channel
 
+* Name : str
+* Summary : str
+* Type : enum
+* Chanel URL : url
+* Trusted : Bool
+* _Ministry_ : **Ministry[0,*]**
+* _Videos_ : **Video**[0..*]
+* _Series_ : **Series**[0..*]
+
+
 ### Series
+
+Title : str
+* _Summary_ : str
+* _Topic_ : Topic[0..*]
+* _Speaker_ : Speaker[0..*]
+* Ministry : Ministry[1]
+* _Videos_ : **Video**[0..*]
+* _Bible Book_ : **Bible Book**[0..*]
+* _Year Start_ : int
+* _Year End_ : int
+
 
 ### Bible Book
 
+* Name : enum
+* Summary : str
+* Type : enum
+
+
 ### Ministry
+
+(e.g. Keswick, JPC)
+
+* Name : str
+* _Summary_: str
+* _Videos_ : **Video**[0..*]
+* _Series_ : **Series**[0..*] 
+* _Channel_ : Channel[0..*]
+*_ Weblink_: URL
+* Thumbnail : str (file location or url)
 
 ### Demographic 
