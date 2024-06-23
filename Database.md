@@ -91,6 +91,7 @@ Italic entries are optional inputs.
 
 ### Bible Book
 
+* ID: int
 * Name : enum
 * Summary : str
 * Type : enum
