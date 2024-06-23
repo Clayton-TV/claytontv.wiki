@@ -69,7 +69,7 @@ Italic entries are optional inputs.
 * Name : str
 * Summary : str
 * Type : enum
-* Chanel URL : url
+* Channel URL : url
 * Trusted : Bool
 * _Ministry_ : **Ministry[0,*]**
 * _Videos_ : **Video**[0..*]
