@@ -94,7 +94,7 @@ Italic entries are optional inputs.
 * ID: int
 * Name : enum
 * Summary : str
-* Type : enum
+* [Type](https://github.com/Clayton-TV/claytontv/wiki/Bible-Book-Type#bible-book-type): enum
 
 
 ### Ministry
