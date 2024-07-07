@@ -10,6 +10,9 @@ Clayton TV has an extensive range of teaching and preaching organised by both se
 
 ## Contents
 
+### Getting Setup
+* [Windows](https://github.com/Clayton-TV/claytontv/wiki/Windows)
+
 ### Front End
 
 ### Back End
