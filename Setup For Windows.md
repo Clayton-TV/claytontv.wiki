@@ -23,7 +23,7 @@ for windows from start to finish how to get up and running on windows
         * [Pycharm Community](https://github.com/Clayton-TV/claytontv/wiki/Setup-For-Windows#pycharm-community)
 * [Add to environment variables windows](https://github.com/Clayton-TV/claytontv/wiki/Setup-For-Windows#add-to-environment-variables-windows)
 * [How to Start the server locally](https://github.com/Clayton-TV/claytontv/wiki/Setup-For-Windows#how-to-start-the-server-locally)
-* [Troubleshooting](https://github.com/Clayton-TV/claytontv/wiki/Setup-For-Windows#how-to-start-the-server-locally) 
+* [Troubleshooting](https://github.com/Clayton-TV/claytontv/wiki/Setup-For-Windows#troubleshooting) 
 
 ---
 
