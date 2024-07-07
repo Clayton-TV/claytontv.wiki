@@ -12,27 +12,18 @@ for windows from start to finish how to get up and running on windows
 
 # Table of contents
 
-## what programs you will need
-
-### Installing programs hints
-
-#### Python
-
-#### Nodejs
-
-#### Visual Studio Code
-
-#### Git Install for Visual Studio
-
-#### desktop.github
-
-#### Pycharm Community
-
-## Add to environment variables windows
-
-## How to Start the server locally
-
-## Troubleshooting 
+* [what programs you will need](https://github.com/Clayton-TV/claytontv/wiki/Setup-For-Windows#what-programs-you-will-need-1)
+    * [Installing programs hints](https://github.com/Clayton-TV/claytontv/wiki/Setup-For-Windows#installing-programs-hints-1)
+        * [Python](https://github.com/Clayton-TV/claytontv/wiki/Setup-For-Windows#python-1)
+        * [Nodejs](https://github.com/Clayton-TV/claytontv/wiki/Setup-For-Windows#nodejs-1)
+        * [Visual Studio Code](https://github.com/Clayton-TV/claytontv/wiki/Setup-For-Windows#visual-studio-code-1)
+        * [Visual Studio Extensions](https://github.com/Clayton-TV/claytontv/wiki/Setup-For-Windows#visual-studio-extensions)
+        * [Git Install for Visual Studio](https://github.com/Clayton-TV/claytontv/wiki/Setup-For-Windows#git-install-for-visual-studio-code)
+        * [Desktop.github](https://github.com/Clayton-TV/claytontv/wiki/Setup-For-Windows#desktop-github-app)
+        * [Pycharm Community](https://github.com/Clayton-TV/claytontv/wiki/Setup-For-Windows#pycharm-community-1)
+* [Add to environment variables windows](https://github.com/Clayton-TV/claytontv/wiki/Setup-For-Windows#add-to-environment-variables-windows-1)
+* [How to Start the server locally](https://github.com/Clayton-TV/claytontv/wiki/Setup-For-Windows#how-to-start-the-server-locally-1)
+* [Troubleshooting](https://github.com/Clayton-TV/claytontv/wiki/Setup-For-Windows#how-to-start-the-server-locally-1) 
 
 ---
 
