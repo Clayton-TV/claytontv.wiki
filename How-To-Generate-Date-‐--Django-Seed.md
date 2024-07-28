@@ -5,3 +5,7 @@ https://github.com/Brobin/django-seed
 Then use the command:
 
 `$ python manage.py seed api --number=15`
+
+### Troubleshooting
+
+You may first need to install python_seed and django_seed, and if prompted, psycopg2 with pip
