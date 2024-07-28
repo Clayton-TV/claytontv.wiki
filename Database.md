@@ -10,6 +10,12 @@ This wiki is based on the original discussion captured in reference 1.
 
 1. [UML_claytonDB](https://docs.google.com/presentation/d/1rchfotEtxwrNWhZ361O7VdPJLFt2AgHBkKpz9gZ8QPs/edit#slide=id.g2c6acac7f67_7_1)
 
+## Viewing the database
+
+The database can be viewed and edited from the django admin portal. To do this you first need to set up a superuser account for yourself (note, this will only let you view and edit your local instance of the database at the moment, so don't worry about breaking things). To create a superuser, in a terminal navigate to the repository main folder and type `python manage.py createsuperuser`, this should prompt you to create a username, email and password. 
+Once you have created this you can log into the admin portal. To do this, run the server (`python manage.py runserver` and `npm run dev`) then navigate to the localhost page and add '/admin' on the end:  e.g. http://127.0.0.1:8000/admin. 
+
+
 ## Data Tables
 
 Currently the following high level data tables are planned.
