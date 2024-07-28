@@ -4,7 +4,7 @@ https://github.com/Brobin/django-seed
 
 Then use the command:
 
-`$ python manage.py seed api --number=15`
+`$ python manage.py seed catalogue --number=15`
 
 ### Troubleshooting
 
