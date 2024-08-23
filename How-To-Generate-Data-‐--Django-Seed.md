@@ -21,4 +21,4 @@ You may first need to install python_seed and django_seed, and if prompted, psyc
 
 Launch the server (`npm run dev` in one terminal, `python manage.py runserver` in another) and go to the localhost page prompted from the python launch (e.g.  http://127.0.0.1:8000/ ). Click in the address bar in your browser and add 'admin' to the end of the localhost address ( http://127.0.0.1:8000/admin) this will take you to the django admin page. 
 
-You can then enter your admin login details to access this page and it will show you the contents of your local database. You can manually add new entries to the database from this page.
+You can then enter your admin login details to access this page and it will show you the contents of your local database. You can manually add new entries to the database from this page. (For instructions on getting admin login details for this page please see the 'viewing the database' section of the Database wiki page.
