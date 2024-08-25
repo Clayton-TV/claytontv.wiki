@@ -9,7 +9,7 @@ https://github.com/Brobin/django-seed
 
 Then use the command in a terminal within the claytontv folder:
 
-`$ python manage.py seed catalogue --number=15`
+`python manage.py seed catalogue --number=15`
 
 Where the number is the number of entries to create. 
 
