@@ -8,7 +8,9 @@ Django allows management commands to be run using the command below replacing \_
 
 To add a command it needs to be added to in claytontv\catalogue\management\commands folder. (the management and commands folder need __init__ files, these have already been added to the folder strucutre, these are empty.
 
-The command will be the name of the file e.g. importer is the name of the file i.e. importer.py. It is not referenced in the file itself
+The command will be the name of the file e.g. importer is the name of the file i.e. importer.py. It is not referenced in the file itself.
+
+TBC....
 
 
 
