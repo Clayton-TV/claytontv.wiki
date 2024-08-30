@@ -6,3 +6,4 @@ Django allows management commands to be run using the command below replacing \_
 
 # Making New Commands
 
+To add a command it needs to be added to
