@@ -19,6 +19,7 @@ Clayton TV has an extensive range of teaching and preaching organised by both se
 
 * [Database](https://github.com/Clayton-TV/claytontv/wiki/Database)
 * [Generating Data](https://github.com/Clayton-TV/claytontv/wiki/How-To-Generate-Data-%E2%80%90--Django-Seed)
+* [Adding Commands](https://github.com/Clayton-TV/claytontv/wiki/Management-Commands)
 
 ### Development
 
