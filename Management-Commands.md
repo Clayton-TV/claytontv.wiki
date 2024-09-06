@@ -3,14 +3,25 @@ Django allows management commands to be run using the command below replacing \_
 
 `python manage.py _command_`
 
+Teh django documentation for this can be found [here](https://docs.djangoproject.com/en/5.1/howto/custom-management-commands/).
 
 # Making New Commands
 
-To add a command it needs to be added to in claytontv\catalogue\management\commands folder. (the management and commands folder need __init__ files, these have already been added to the folder strucutre, these are empty.
+To add a command it needs to be added to in claytontv\catalogue\management\commands folder. (the management and commands folder need __init__ files, these have already been added to the folder structure, these do not need to contain anything.
 
 The command will be the name of the file e.g. importer is the name of the file i.e. importer.py. It is not referenced in the file itself.
 
-TBC....
+To make a command it needs to contain a class called command that inherits from the Django "BaseCommand" class.
+
+`class Command(BaseCommand):`
+
+The class then requires two functions for the command to funciton:
+
+'def add_arguments(self, parser):'
+
+and
+
+'def handle(self, *args, **options):'
 
 
 
