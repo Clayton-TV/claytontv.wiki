@@ -23,7 +23,7 @@ and
 
 `def handle(self, *args, **options):`
 
-
+The first of these is how you define the arguments and commands for your code, the second is where the code that is executed when the command is run actually resides.
 
 # Current Commands
 
