@@ -17,11 +17,11 @@ To make a command it needs to contain a class called command that inherits from 
 
 The class then requires two functions for the command to funciton:
 
-'def add_arguments(self, parser):'
+`def add_arguments(self, parser):`
 
 and
 
-'def handle(self, *args, **options):'
+`def handle(self, *args, **options):`
 
 
 
