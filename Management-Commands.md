@@ -3,7 +3,7 @@ Django allows management commands to be run using the command below replacing \_
 
 `python manage.py _command_`
 
-Teh django documentation for this can be found [here](https://docs.djangoproject.com/en/5.1/howto/custom-management-commands/).
+The django documentation for this can be found [here](https://docs.djangoproject.com/en/5.1/howto/custom-management-commands/).
 
 # Making New Commands
 
