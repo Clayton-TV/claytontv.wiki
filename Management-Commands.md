@@ -9,7 +9,8 @@ The django documentation for this can be found [here](https://docs.djangoproject
 
 As a quick reference on how to get the server running:
 
-1. Start a terminal and enter the commands:
+1. Start a terminal and run the following commands:
+
 `pipenv shell`
 
 `python manage.py makemigrations`
@@ -18,8 +19,9 @@ As a quick reference on how to get the server running:
 
 `python manage.py runserver`
 
+2. Start another terminal and run the command:
 
-2. Start another
+`npm run dev`
 
 
 # Making New Commands
