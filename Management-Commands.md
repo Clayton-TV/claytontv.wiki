@@ -23,6 +23,7 @@ As a quick reference on how to get the server running:
 
 `npm run dev`
 
+3. Finally start a third terminal, this is the terminal you'll use to run commands.
 
 # Making New Commands
 
