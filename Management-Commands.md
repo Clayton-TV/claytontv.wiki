@@ -5,6 +5,20 @@ Django allows management commands to be run using the command below replacing \_
 
 The django documentation for this can be found [here](https://docs.djangoproject.com/en/5.1/howto/custom-management-commands/).
 
+# Server Quick Start Guide
+
+As a quick reference on how to get the server running:
+
+1. Start a terminal and enter the commands:
+'pipenv shell'
+'python manage.py makemigrations
+'python manage.py migrate'
+python manage.py runserver'
+
+
+2. Start another
+
+
 # Making New Commands
 
 To add a command it needs to be added to in claytontv\catalogue\management\commands folder. (the management and commands folder need __init__ files, these have already been added to the folder structure, these do not need to contain anything.
