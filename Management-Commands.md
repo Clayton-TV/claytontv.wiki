@@ -11,8 +11,11 @@ As a quick reference on how to get the server running:
 
 1. Start a terminal and enter the commands:
 `pipenv shell`
+
 `python manage.py makemigrations`
+
 `python manage.py migrate`
+
 `python manage.py runserver`
 
 
