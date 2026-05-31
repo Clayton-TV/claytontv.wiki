@@ -54,3 +54,9 @@ The first of these is how you define the arguments and commands for your code, t
 Imports the bible book data table from a CSV
 ###Options
 --DEBUG : This runs the command verbosely for debug purposes.
+
+
+Run the current commands with: `python manage.py <command_name>`
+
+For example, for the legacy db import, have the relevant csv files in the CSV folder and the link table in the catalogue/management/commands folder. 
+The run `python manage.py import_all`
