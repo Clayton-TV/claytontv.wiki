@@ -77,9 +77,12 @@ Once `migrate` runs successfully, you can go back into MySQL Workbench, refresh 
 
 You will need to have the CSV files containing the transformed data in the CSV folder, and the link table in the catalogue/management/commands folder for this to work. If you need access to this data please contact one of the backend team (Fehings, Ettie, Caitlin, Landy).
 
-Once the data is in place, activate the virtual environment and run `python manage.py link_all`
+Once the data is in place, activate the virtual environment and run `python manage.py import_all`
+
+Then need to link the tables with: `python manage.py link_all`
 
 This should add and link the data so it will appear in the localhost version of the site. 
+
 
 ## Populating the Database - Randomly generated data
 
