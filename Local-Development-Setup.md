@@ -4,9 +4,9 @@ In order to join in with local development, you will need to follow the README i
 
 Assuming you have successfully cloned the repository and installed the dependencies, you then need to create a local database to connect to in order to view the website locally.
 
-## Recommended Add Ons:
- - MySQL workbench (or similar DB viewer)
+## Recommended Add On:
  - Docker
+Docker is a containerisation software.
 
 ## Set up a local SQL server and database
 
@@ -30,20 +30,7 @@ If you have Docker installed, you don't need to install MySQL or Postgres on you
     ```
 
 
-### Step 2: Create a Blank Database
-
-Now that the server is running, you need to create the actual empty "container" for your Django app.
-
-1. Open **MySQL Workbench**.
-2. Click the **`+`** icon next to "MySQL Connections" to create a new connection.
-3. Name it `Local` and set:
-   * **Hostname:** `127.0.0.1` (or `localhost`)
-   * **Port:** `3306`
-   * **Username:** `root`
-4. Click **Test Connection**, enter the root password you set in Step 1, and save it.
-
-
-### Step 3: Configure Django `local_settings.py`
+### Step 2: Configure Django `local_settings.py`
 
 Open your Django project and find the `DATABASES` setting. Replace the default SQLite configuration with your new local setup:
 
@@ -61,8 +48,7 @@ DATABASES = {
 ```
 
 
-
-### Step 4: Migrate
+### Step 3: Migrate
 
 Since you already have the Django schema ready to go, open your terminal, navigate to your project directory containing `manage.py`, and run:
 
