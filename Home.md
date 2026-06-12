@@ -10,6 +10,10 @@ Clayton TV has an extensive range of teaching and preaching organised by both se
 
 ## Contents
 
+### For everyone
+* [The new Clayton TV (beta)](https://github.com/Clayton-TV/claytontv/wiki/The-Beta-Site) — what the new site is and how to try it
+* [How content stays up to date](https://github.com/Clayton-TV/claytontv/wiki/Keeping-Content-Up-To-Date) — no double data entry
+
 ### Getting Setup
 * [Windows](https://github.com/Clayton-TV/claytontv/wiki/Setup-For-Windows)
 
