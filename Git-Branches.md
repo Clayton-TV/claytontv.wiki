@@ -1,31 +1,76 @@
 # Git Branches
 
-## Introduction
+All development happens on **branches**, never straight on the shared branches.
+You make a branch, do your work on it, then open a pull request to merge it back.
+This keeps everyone's work separate until it's ready.
 
-To separate out the development work from the current main branch, development is undertaken in separate branches.
+The branch we build on is **`dev`**. Your work starts from dev and, once
+reviewed, goes back into dev. From there it's promoted on to beta and eventually
+production — see
+[Environments and Deployments](https://github.com/Clayton-TV/claytontv/wiki/Environments-and-Deployments)
+for the full journey.
 
-## Creating a branch
+## Start from an issue
 
-Run `git checkout -b <branch-name>` to create a new branch and check that out. Whilst on this branch, this is the branch that git commits will go to.
+Work is tracked in **GitHub issues** on the
+[Delivery board](https://github.com/orgs/Clayton-TV/projects/6). Pick up (or
+raise) the issue you're working on first — it gives you an issue number, which
+you'll use in your branch name and pull request.
 
-The branch name should be derived from the task or issue being addressed, and you can include your username if appropriate.
+## Create your branch
+
+Make sure you're up to date with dev, then branch off it:
+
+```bash
+git checkout dev
+git pull
+git checkout -b claytontv/<issue>/<slug>
+```
+
+Name branches **`claytontv/<issue>/<slug>`** — the issue number and a couple of
+words describing the work, so anyone can tell at a glance what a branch is for.
+For example, `claytontv/348/deployment-docs`. Everything you commit while on this
+branch stays on this branch.
+
+## Do the work and commit
+
+Commit as you go. Small, self-contained commits are easier to review than one
+giant one:
+
+```bash
+git add <files>
+git commit -m "Short description of the change"
+```
+
+## Push and open a pull request
+
+Push your branch up to GitHub:
+
+```bash
+git push
+```
+
+If it's a brand-new branch, git will print a command to create it on GitHub — run
+that, or just confirm when prompted. Then open the
+[repository](https://github.com/Clayton-TV/claytontv) and create a **pull request
+from your branch into `dev`**. Mention the issue in the description (e.g.
+`Closes #348`) so the two stay linked.
+
+**CI must be green before it's merged.** Opening the PR runs the checks
+automatically — tests, linting, type-checking. If any go red, fix them and push
+again; the checks re-run on each push. Once they pass and someone's reviewed it,
+the PR is merged into dev and your work is on its way.
 
 ## Switching between branches
 
-If you have outstanding changes that are not related to the branch you are switching to, either commit these or stash them before switching.
+If you've got changes that don't belong to the branch you're moving to, commit or
+stash them first, then switch:
 
-Run `git checkout <branch-name>`
+```bash
+git checkout <branch-name>
+```
 
-## Merging commits to Main
+## Seeing what's on a branch
 
-Push the commits on your branch to GitHub using `git push`. If the branch does not already exist in the remote (GitHub) repository, it may ask you about creating the branch there - so confirm that you wish to.
-
-Open the [github project](https://github.com/Clayton-TV/claytontv) and create a pull request from your branch.
-
-## Commit history
-
-Use `git log <branch-name>` to list the commits on the specified branch.
-
-
-
-
+`git log` lists the commits on your current branch. `git log dev` shows a named
+one.
