@@ -1,211 +1,91 @@
-# Windows Setup Help
+# Windows setup
 
----
+Use PowerShell for the commands below. The complete setup sequence and current
+project commands are maintained in the [repository README](https://github.com/Clayton-TV/claytontv#readme).
 
-Expanded on  this [Mian site](https://github.com/Clayton-TV/claytontv?tab=readme-ov-file#install-instructions)
+## Install
 
-for windows from start to finish how to get up and running on windows 
+Install these tools:
 
-> Note on the document if you see **XXXX** or some that looks like it was **redacted** it is just the users name of the PC that I got the screenshots from you will have yours in there insted of blank space  
+- [Git for Windows](https://git-scm.com/download/win)
+- [uv](https://docs.astral.sh/uv/getting-started/installation/#installation-methods)
+- [Node.js 22](https://nodejs.org/en/download) (npm is included)
 
----
+Docker is optional. Install [Docker Desktop](https://www.docker.com/products/docker-desktop/)
+with its WSL2 backend only if you need local Typesense search. The application
+uses SQLite locally; no database server is required.
 
-# Table of contents
+Restart PowerShell after installing the tools so their PATH entries are loaded.
+Check the installation:
 
-* [what programs you will need](https://github.com/Clayton-TV/claytontv/wiki/Setup-For-Windows#what-programs-you-will-need)
-    * [Installing programs hints](https://github.com/Clayton-TV/claytontv/wiki/Setup-For-Windows#installing-programs-hints)
-        * [Python](https://github.com/Clayton-TV/claytontv/wiki/Setup-For-Windows#python)
-        * [Nodejs](https://github.com/Clayton-TV/claytontv/wiki/Setup-For-Windows#nodejs)
-        * [Visual Studio Code](https://github.com/Clayton-TV/claytontv/wiki/Setup-For-Windows#visual-studio-code)
-        * [Visual Studio Extensions](https://github.com/Clayton-TV/claytontv/wiki/Setup-For-Windows#visual-studio-extensions)
-        * [Git Install for Visual Studio](https://github.com/Clayton-TV/claytontv/wiki/Setup-For-Windows#git-install-for-visual-studio-code)
-        * [Desktop.github](https://github.com/Clayton-TV/claytontv/wiki/Setup-For-Windows#desktop-github-app)
-        * [Pycharm Community](https://github.com/Clayton-TV/claytontv/wiki/Setup-For-Windows#pycharm-community)
-* [Add to environment variables windows](https://github.com/Clayton-TV/claytontv/wiki/Setup-For-Windows#add-to-environment-variables-windows)
-* [How to Start the server locally](https://github.com/Clayton-TV/claytontv/wiki/Setup-For-Windows#how-to-start-the-server-locally)
-* [Troubleshooting](https://github.com/Clayton-TV/claytontv/wiki/Setup-For-Windows#troubleshooting) 
-
----
-
-## what programs you will need
-
-[python](https://www.python.org/downloads/release/python-3123/ )
-
-[nodejs](https://nodejs.org/en/download/prebuilt-installer)
-
-[Visual Studio Code](https://code.visualstudio.com/)
-
-[desktop.github](https://desktop.github.com/)
-
-[Pycharm Community](https://www.jetbrains.com/toolbox-app/)
-
----
-
-### Installing programs hints
-
-#### Python
-
-Python 3.12.3 is what we are using right now though any new version should work 
-
-![Install Python 3.12.3 options](image.png)
-
-![Setup was successful (disable path length limit) ](image-1.png)
-
-![Setup was successful](image-2.png)
-
-#### Nodejs
-
-Node.js v20.15.0 (LTS) is what we are using right now though any new version should work 
-
-![Setup for Node.js](image-3.png)
-
-![Install chocolatey](image-31.png)
-
->You can in chocolatey if you are experienced in it for this we will not install it
-
-![Node.js installed](image-5.png)
-
-#### Visual Studio Code
-Extension in visual studio for this project that you will need
-
-![Visual Studio Optional install tags](image-6.png)
-
-![Visual Studio ready to run](image-7.png)
-
-##### Visual Studio Extensions
-
-batisteo.vscode-django
-
-davidanson.vscode-markdownlint
-
-ms-python.debugpy
-
-ms-python.python
-
-shd101wyy.markdown-preview-enhanced
-
-Vue - Official
-
-Tailwind CSS IntelliSense
-
-#### Git Install for Visual Studio Code
-
-this may come up when you are setting up Visual Studio for the frsit time 
-
-[git website](https://git-scm.com/book/en/v2\Getting-Started-Installing-Git)
-
-[Windows download Page](https://git-scm.com/download/win)
-
-![alt text](image-8.png)
-
-![alt text](image-9.png)
-
->When you get to this screen you can use Vm if that is your personal preference  
-![alt text](image-10.png) 
-
-we will be useing Visual studio code option
-![alt text](image-32.png)
-
-![alt text](image-11.png) 
-
-![alt text](image-12.png)
-
-![alt text](image-13.png)
-
-![alt text](image-14.png)
-
-![alt text](image-15.png)
-
-![alt text](image-16.png)
-
-![alt text](image-17.png)
-
-![alt text](image-18.png)
-
-![alt text](image-19.png)
-
-![alt text](image-20.png)
-
-then click install
-
-#### Desktop Github app
-
-![alt text](image-21.png)
-
-sing in then That is it all setup for it 
-
-#### Pycharm Community
-
-![alt text](image-22.png)
-
----
-
-## Add to environment variables windows
-
-> These steps might not be necessary if you don't let node install more tools **(e.g chocolatey)** for it
-
-into Path for the user and for the system Path
-
-add this line C:\Users\XXXX\AppData\Local\Programs\Python\Python312\Scripts\
-add this line C:\Users\XXXX\AppData\Local\Programs\Python\Python312\
-
-then move them up to the top of the paths on the main box
-
-How to edit them 
-Search for “Edit the system environment variables”
-![alt text](image-23.png)
-
-then in Path for both User/System edit then add the path in 
-![alt text](image-24.png)
-
-Once you have done this you should be good to go.
-
----
-
-## How to Start the server locally
-C:\Users\XXXX\Clayton New Website\claytontv
-cmd in the Address bar
-![alt text](image-25.png)
-
-Then press enter
-CMD will pop up 
-In the terminal
-Enter
+```powershell
+git --version
+uv --version
+node --version   # 22 or later
+npm --version
 ```
-pipenv shell
+
+## Clone and install
+
+```powershell
+git clone https://github.com/Clayton-TV/claytontv.git
+cd claytontv
+uv sync
+npm install
 ```
-should look something like this 
-![alt text](image-26.png)
 
-then run 
+`uv run` uses the project virtual environment automatically. Activation is
+optional. If you want an activated PowerShell session:
+
+```powershell
+.venv\Scripts\Activate.ps1
 ```
-python manage.py runserver
+
+If PowerShell blocks the script, either skip activation and keep using `uv run`,
+or allow it for the current session only:
+
+```powershell
+Set-ExecutionPolicy -Scope Process -ExecutionPolicy Bypass
+.venv\Scripts\Activate.ps1
 ```
-![alt text](image-27.png)
 
-then open a new terminal
-![alt text](image-28.png)
+## Configure and seed
 
-then enter 
+```powershell
+Copy-Item .env.example .env
+uv run poe generate-key
+uv run poe manage migrate
+uv run poe manage link_and_import_all
 ```
-npm run dev
+
+The import loads the CSV catalogue and takes a few minutes. It wipes and reloads
+the local database; do not run it against a database you need to preserve.
+
+## Run the application
+
+```powershell
+uv run poe dev
 ```
-should look something like this
-![alt text](image-29.png)
 
-then go to this web link 
-[localhost](http://localhost:8000/)  (which is http://localhost:8000/ ) 
+Open [http://localhost:8000](http://localhost:8000). The command runs Django on
+port 8000 and Vite on port 5173; open the Django URL.
 
-it should something like this 
-![alt text](image-30.png) 
+Search works without Typesense. To run the optional local search container, set
+`TYPESENSE_API_KEY` in `.env`, then use a second PowerShell window:
 
-Then  add / to  http://localhost:8000/ and type what page to go to that you would like to view
+```powershell
+docker compose up -d typesense
+uv run poe manage reindex_search
+```
 
-An example of this is this [http://localhost:8000/==getinvolved/updates==](http://localhost:8000/getinvolved/updates)
+Stop it with `docker compose down` when finished.
 
-That is you all set
+## Common issues
 
----
-
-## Troubleshooting 
-Will be added to this when they come up :)
+- `uv`, `node`, or `npm` is not recognized: restart PowerShell or check that the
+  installer added the tool to PATH.
+- `Activate.ps1` is blocked: skip activation, or use the session-only execution
+  policy command above.
+- The site has no videos: run the catalogue import in the configuration step.
+- `docker` is not recognized: Docker is only needed for the optional Typesense
+  setup; the application runs without it.
