@@ -1,16 +1,16 @@
 # Local development setup
 
 This page is a quick orientation. The full step-by-step lives in the
-[repo README](https://github.com/Clayton-TV/claytontv#readme), which is kept in
-sync with the code — treat it as the source of truth and follow it start to
-finish.
+[repo README](https://github.com/Clayton-TV/claytontv/blob/dev/README.md), which
+is the active integration branch's source of truth — follow it start to finish.
 
 ## What you'll install
 
 - **uv** — manages Python and the Python dependencies. It installs the right
   Python (3.14, pinned in `.python-version`) for you, so there's no separate
   Python to set up.
-- **Node 22+ and npm** — for the Vue/Vite frontend.
+- **Node 22 and npm** — for the Vue/Vite frontend. Use Node 22; newer versions
+  are not currently supported by the project toolchain.
 
 That's it locally. The database is **SQLite** — a file on disk, no server to
 install and no `DATABASES` to configure.
@@ -50,7 +50,7 @@ so only point it at a local database. Without it the site runs but has no videos
 
 ## Windows
 
-The commands above work the same on Windows. For a walkthrough with the Windows
-installers and screenshots, see the
+The commands above work the same on Windows. For Windows-specific PowerShell
+commands, see the
 [Setup For Windows](https://github.com/Clayton-TV/claytontv/wiki/Setup-For-Windows)
 page.

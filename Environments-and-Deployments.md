@@ -44,5 +44,5 @@ from there too.
 
 The nuts and bolts — server layout, services, secrets, the release procedure
 itself — live in
-[`docs/DEPLOYMENT.md`](https://github.com/Clayton-TV/claytontv/blob/main/docs/DEPLOYMENT.md)
+[`docs/DEPLOYMENT.md`](https://github.com/Clayton-TV/claytontv/blob/dev/docs/DEPLOYMENT.md)
 in the main repo. That's the source of truth for anything at the server level.

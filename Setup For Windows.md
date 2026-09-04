@@ -1,7 +1,7 @@
 # Windows setup
 
 Use PowerShell for the commands below. The complete setup sequence and current
-project commands are maintained in the [repository README](https://github.com/Clayton-TV/claytontv#readme).
+project commands are maintained in the [dev branch README](https://github.com/Clayton-TV/claytontv/blob/dev/README.md).
 
 ## Install
 
@@ -9,7 +9,8 @@ Install these tools:
 
 - [Git for Windows](https://git-scm.com/download/win)
 - [uv](https://docs.astral.sh/uv/getting-started/installation/#installation-methods)
-- [Node.js 22](https://nodejs.org/en/download) (npm is included)
+- [Node.js 22](https://nodejs.org/en/download) (npm is included). Use Node 22;
+  newer versions are not currently supported by the project toolchain.
 
 Docker is optional. Install [Docker Desktop](https://www.docker.com/products/docker-desktop/)
 with its WSL2 backend only if you need local Typesense search. The application
@@ -28,7 +29,7 @@ npm --version
 ## Clone and install
 
 ```powershell
-git clone https://github.com/Clayton-TV/claytontv.git
+git clone --branch dev https://github.com/Clayton-TV/claytontv.git
 cd claytontv
 uv sync
 npm install
